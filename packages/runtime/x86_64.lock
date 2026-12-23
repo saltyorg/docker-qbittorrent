@@ -1,6 +1,6 @@
 # apk-lock: 1
 # architecture: x86_64
-# parent: saltydk/alpine-s6overlay:sha-b51ac8aea64febe980b73deadd1f7e9df1ca628e@sha256:c40ce2e1171c2d4926632f0cb0cff57300a6b2aa30fb65468a5039934107c766
+# parent: saltydk/alpine-s6overlay:sha-10249fe66828d28874e7ce255ecd30e26b02174b@sha256:1e175ae1914d67de4b0d75032b271bf0fdc148599b2a663cc2ad2469083b865b
 # requests-sha256: 441b3f3d4d68a277cc15c971403de38bd775bb0a54735db6c2652f9cf483d898
 7zip=26.01-r0
 acl-libs=2.3.2-r1
@@ -8,7 +8,7 @@ alpine-baselayout=3.7.2-r1
 alpine-baselayout-data=3.7.2-r1
 alpine-keys=2.6-r0
 alpine-release=3.24.4-r0
-apk-tools=3.0.14-r0
+apk-tools=3.0.15-r0
 bash=5.3.9-r1
 bind-libs=9.20.30-r0
 bind-tools=9.20.30-r0
@@ -32,7 +32,7 @@ json-c=0.18-r1
 keyutils-libs=1.6.3-r4
 krb5-conf=1.0-r2
 krb5-libs=1.22.5-r0
-libapk=3.0.14-r0
+libapk=3.0.15-r0
 libattr=2.5.2-r2
 libbsd=0.12.2-r0
 libbz2=1.0.8-r6
